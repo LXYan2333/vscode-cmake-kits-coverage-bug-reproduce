@@ -1,0 +1,6 @@
+{
+    "cmake.coverageInfoFiles": [
+        "${workspaceFolder}/build/hello_test_coverage.info"
+    ],
+    "cmake.preRunCoverageTarget": "hello_test_coverage"
+}
